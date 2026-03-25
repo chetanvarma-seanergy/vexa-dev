@@ -1,0 +1,70 @@
+{
+    "id": "5f8d0b47bbe4d36fdb38318996fdfd412ce0ea694d6706bc81acdcea73ee8102",
+    "env": {
+        "buildhome": "version-center",
+        "platform": "linux",
+        "CURRENT_PROD": "linux",
+        "workflow": "release",
+        "ENABLE_JIRA_CHECK": "true",
+        "distro": "u18",
+        "VERSION": "1.0.0",
+        "BRANCH": "release-client-6.x",
+        "action": "add",
+        "module_name": "libglib2",
+        "repo_url": "https://git.zoom.us/vendors/libglib2",
+        "repo_branch": "2.72.4",
+        "build_file": "ci/linux/build_v2.sh",
+        "jira_id": "ZOOM-871295",
+        "BUILD_LABEL": "build",
+        "BUILD_NUMBER": "949",
+        "BUILDVERSION": "1.0.0.949",
+        "ZOOMCI_TAGS": "binary_detected"
+    },
+    "commits": [
+        {
+            "branch": "2.72.4",
+            "commit": "099533ceb0f3f1f329a9460ed7908756d1e72353",
+            "group": "vendors",
+            "is_tag": false,
+            "name": "libglib2",
+            "target": "libglib2"
+        }
+    ],
+    "others": {
+        "jira": [
+            "ZOOM-903955",
+            "ZOOM-928876"
+        ]
+    },
+    "info": {
+        "agent": "k8s",
+        "epoch": 1747906489983,
+        "human_readable": "2025-05-22T09:34:59Z",
+        "jenkins_instance": "client",
+        "job_path": "Client/Client/DMT/linux/release",
+        "build_url": "https://jenkins.client.corp.zoom.us/job/Client/job/Client/job/DMT/job/linux/job/release/949/",
+        "build_tag": "jenkins-Client-Client-DMT-linux-release-949",
+        "build_number": "949",
+        "build_env": "action=add\nCURRENT_PROD=linux\nmodule_name=libglib2\nrepo_url=https://git.zoom.us/vendors/libglib2\nrepo_branch=2.72.4\nbuild_file=ci/linux/build_v2.sh\njira_id=ZOOM-871295",
+        "zoom_service": "",
+        "in_queue_duration": 1211472,
+        "shared_library_branch": "master",
+        "shared_library_commit": "64c486dfe7cf006822ae28c69285fb88d71f084d",
+        "build_image": "artifacts.corp.zoom.us/zoomci-docker-dev/zoomci/ubuntu18:1.0.0.2248",
+        "agent_waiting_duration": 4420,
+        "build_user": "levi.li",
+        "node_name": "build-k8s02-16",
+        "common_library_resolver": "zoom-release-resolver",
+        "pipeline_options": "",
+        "component": null
+    },
+    "tmp": {
+        "overriddenBranches": {},
+        "overriddenCommits": {},
+        "wrapTargets": [
+            "conan"
+        ]
+    },
+    "artifacts": [],
+    "buildhome": "version-center"
+}
